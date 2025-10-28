@@ -1,0 +1,157 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.3.0/schema.json",
+  "name": "e933e2100582bdb5924f",
+  "position": {
+    "x": 105.88235294117648,
+    "y": 32.941176470588239,
+    "z": 0,
+    "height": 654.11764705882354,
+    "width": 352.35294117647061
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Flag"
+                }
+              },
+              "queryRef": "_Measures.Flag",
+              "nativeQueryRef": "Flag"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dCountries"
+                    }
+                  },
+                  "Property": "CountryNameENG"
+                }
+              },
+              "queryRef": "dCountries.CountryNameENG",
+              "nativeQueryRef": "Country",
+              "displayName": "Country"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "grid": [
+        {
+          "properties": {
+            "imageHeight": {
+              "expr": {
+                "Literal": {
+                  "Value": "32D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnWidth": [
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "205.9424490597034D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "dCountries.CountryNameENG"
+          }
+        },
+        {
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "121.29652721825235D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "_Measures.Flag"
+          }
+        }
+      ],
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "stylePreset": [
+        {
+          "properties": {
+            "name": {
+              "expr": {
+                "Literal": {
+                  "Value": "'None'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "fb5c7f6b4460e0ea7263",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Flag"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "27b26f58bbf8d5c89b79",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dCountries"
+              }
+            },
+            "Property": "CountryNameENG"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
+  }
+}

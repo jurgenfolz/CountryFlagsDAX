@@ -1,0 +1,251 @@
+ISO,ISO3,ISO-Numeric,fips,CountryNameENG
+AF,AFG,4,AF,Afghanistan
+AX,ALA,248,,Aland Islands
+AL,ALB,8,AL,Albania
+DZ,DZA,12,AG,Algeria
+AS,ASM,16,AQ,American Samoa
+AD,AND,20,AN,Andorra
+AO,AGO,24,AO,Angola
+AI,AIA,660,AV,Anguilla
+AQ,ATA,10,AY,Antarctica
+AG,ATG,28,AC,Antigua and Barbuda
+AR,ARG,32,AR,Argentina
+AM,ARM,51,AM,Armenia
+AW,ABW,533,AA,Aruba
+AU,AUS,36,AS,Australia
+AT,AUT,40,AU,Austria
+AZ,AZE,31,AJ,Azerbaijan
+BS,BHS,44,BF,Bahamas
+BH,BHR,48,BA,Bahrain
+BD,BGD,50,BG,Bangladesh
+BB,BRB,52,BB,Barbados
+BY,BLR,112,BO,Belarus
+BE,BEL,56,BE,Belgium
+BZ,BLZ,84,BH,Belize
+BJ,BEN,204,BN,Benin
+BM,BMU,60,BD,Bermuda
+BT,BTN,64,BT,Bhutan
+BO,BOL,68,BL,Bolivia
+BQ,BES,535,,"Bonaire, Saint Eustatius and Saba"
+BA,BIH,70,BK,Bosnia and Herzegovina
+BW,BWA,72,BC,Botswana
+BV,BVT,74,BV,Bouvet Island
+BR,BRA,76,BR,Brazil
+IO,IOT,86,IO,British Indian Ocean Territory
+VG,VGB,92,VI,British Virgin Islands
+BN,BRN,96,BX,Brunei
+BG,BGR,100,BU,Bulgaria
+BF,BFA,854,UV,Burkina Faso
+BI,BDI,108,BY,Burundi
+CV,CPV,132,CV,Cabo Verde
+KH,KHM,116,CB,Cambodia
+CM,CMR,120,CM,Cameroon
+CA,CAN,124,CA,Canada
+KY,CYM,136,CJ,Cayman Islands
+CF,CAF,140,CT,Central African Republic
+TD,TCD,148,CD,Chad
+CL,CHL,152,CI,Chile
+CN,CHN,156,CH,China
+CX,CXR,162,KT,Christmas Island
+CC,CCK,166,CK,Cocos Islands
+CO,COL,170,CO,Colombia
+KM,COM,174,CN,Comoros
+CK,COK,184,CW,Cook Islands
+CR,CRI,188,CS,Costa Rica
+HR,HRV,191,HR,Croatia
+CU,CUB,192,CU,Cuba
+CW,CUW,531,UC,Curacao
+CY,CYP,196,CY,Cyprus
+CZ,CZE,203,EZ,Czechia
+CD,COD,180,CG,Democratic Republic of the Congo
+DK,DNK,208,DA,Denmark
+DJ,DJI,262,DJ,Djibouti
+DM,DMA,212,DO,Dominica
+DO,DOM,214,DR,Dominican Republic
+EC,ECU,218,EC,Ecuador
+EG,EGY,818,EG,Egypt
+SV,SLV,222,ES,El Salvador
+GQ,GNQ,226,EK,Equatorial Guinea
+ER,ERI,232,ER,Eritrea
+EE,EST,233,EN,Estonia
+SZ,SWZ,748,WZ,Eswatini
+ET,ETH,231,ET,Ethiopia
+FK,FLK,238,FK,Falkland Islands
+FO,FRO,234,FO,Faroe Islands
+FJ,FJI,242,FJ,Fiji
+FI,FIN,246,FI,Finland
+FR,FRA,250,FR,France
+GF,GUF,254,FG,French Guiana
+PF,PYF,258,FP,French Polynesia
+TF,ATF,260,FS,French Southern Territories
+GA,GAB,266,GB,Gabon
+GM,GMB,270,GA,Gambia
+GE,GEO,268,GG,Georgia
+DE,DEU,276,GM,Germany
+GH,GHA,288,GH,Ghana
+GI,GIB,292,GI,Gibraltar
+GR,GRC,300,GR,Greece
+GL,GRL,304,GL,Greenland
+GD,GRD,308,GJ,Grenada
+GP,GLP,312,GP,Guadeloupe
+GU,GUM,316,GQ,Guam
+GT,GTM,320,GT,Guatemala
+GG,GGY,831,GK,Guernsey
+GN,GIN,324,GV,Guinea
+GW,GNB,624,PU,Guinea-Bissau
+GY,GUY,328,GY,Guyana
+HT,HTI,332,HA,Haiti
+HM,HMD,334,HM,Heard Island and McDonald Islands
+HN,HND,340,HO,Honduras
+HK,HKG,344,HK,Hong Kong
+HU,HUN,348,HU,Hungary
+IS,ISL,352,IC,Iceland
+IN,IND,356,IN,India
+ID,IDN,360,ID,Indonesia
+IR,IRN,364,IR,Iran
+IQ,IRQ,368,IZ,Iraq
+IE,IRL,372,EI,Ireland
+IM,IMN,833,IM,Isle of Man
+IL,ISR,376,IS,Israel
+IT,ITA,380,IT,Italy
+CI,CIV,384,IV,Ivory Coast
+JM,JAM,388,JM,Jamaica
+JP,JPN,392,JA,Japan
+JE,JEY,832,JE,Jersey
+JO,JOR,400,JO,Jordan
+KZ,KAZ,398,KZ,Kazakhstan
+KE,KEN,404,KE,Kenya
+KI,KIR,296,KR,Kiribati
+XK,XKX,0,KV,Kosovo
+KW,KWT,414,KU,Kuwait
+KG,KGZ,417,KG,Kyrgyzstan
+LA,LAO,418,LA,Laos
+LV,LVA,428,LG,Latvia
+LB,LBN,422,LE,Lebanon
+LS,LSO,426,LT,Lesotho
+LR,LBR,430,LI,Liberia
+LY,LBY,434,LY,Libya
+LI,LIE,438,LS,Liechtenstein
+LT,LTU,440,LH,Lithuania
+LU,LUX,442,LU,Luxembourg
+MO,MAC,446,MC,Macao
+MG,MDG,450,MA,Madagascar
+MW,MWI,454,MI,Malawi
+MY,MYS,458,MY,Malaysia
+MV,MDV,462,MV,Maldives
+ML,MLI,466,ML,Mali
+MT,MLT,470,MT,Malta
+MH,MHL,584,RM,Marshall Islands
+MQ,MTQ,474,MB,Martinique
+MR,MRT,478,MR,Mauritania
+MU,MUS,480,MP,Mauritius
+YT,MYT,175,MF,Mayotte
+MX,MEX,484,MX,Mexico
+FM,FSM,583,FM,Micronesia
+MD,MDA,498,MD,Moldova
+MC,MCO,492,MN,Monaco
+MN,MNG,496,MG,Mongolia
+ME,MNE,499,MJ,Montenegro
+MS,MSR,500,MH,Montserrat
+MA,MAR,504,MO,Morocco
+MZ,MOZ,508,MZ,Mozambique
+MM,MMR,104,BM,Myanmar
+,NAM,516,WA,Namibia
+NR,NRU,520,NR,Nauru
+NP,NPL,524,NP,Nepal
+NL,NLD,528,NL,Netherlands
+NC,NCL,540,NC,New Caledonia
+NZ,NZL,554,NZ,New Zealand
+NI,NIC,558,NU,Nicaragua
+NE,NER,562,NG,Niger
+NG,NGA,566,NI,Nigeria
+NU,NIU,570,NE,Niue
+NF,NFK,574,NF,Norfolk Island
+KP,PRK,408,KN,North Korea
+MK,MKD,807,MK,North Macedonia
+MP,MNP,580,CQ,Northern Mariana Islands
+NO,NOR,578,NO,Norway
+OM,OMN,512,MU,Oman
+PK,PAK,586,PK,Pakistan
+PW,PLW,585,PS,Palau
+PS,PSE,275,WE,Palestinian Territory
+PA,PAN,591,PM,Panama
+PG,PNG,598,PP,Papua New Guinea
+PY,PRY,600,PA,Paraguay
+PE,PER,604,PE,Peru
+PH,PHL,608,RP,Philippines
+PN,PCN,612,PC,Pitcairn
+PL,POL,616,PL,Poland
+PT,PRT,620,PO,Portugal
+PR,PRI,630,RQ,Puerto Rico
+QA,QAT,634,QA,Qatar
+CG,COG,178,CF,Republic of the Congo
+RE,REU,638,RE,Reunion
+RO,ROU,642,RO,Romania
+RU,RUS,643,RS,Russia
+RW,RWA,646,RW,Rwanda
+BL,BLM,652,TB,Saint Barthelemy
+SH,SHN,654,SH,Saint Helena
+KN,KNA,659,SC,Saint Kitts and Nevis
+LC,LCA,662,ST,Saint Lucia
+MF,MAF,663,RN,Saint Martin
+PM,SPM,666,SB,Saint Pierre and Miquelon
+VC,VCT,670,VC,Saint Vincent and the Grenadines
+WS,WSM,882,WS,Samoa
+SM,SMR,674,SM,San Marino
+ST,STP,678,TP,Sao Tome and Principe
+SA,SAU,682,SA,Saudi Arabia
+SN,SEN,686,SG,Senegal
+RS,SRB,688,RI,Serbia
+SC,SYC,690,SE,Seychelles
+SL,SLE,694,SL,Sierra Leone
+SG,SGP,702,SN,Singapore
+SX,SXM,534,NN,Sint Maarten
+SK,SVK,703,LO,Slovakia
+SI,SVN,705,SI,Slovenia
+SB,SLB,90,BP,Solomon Islands
+SO,SOM,706,SO,Somalia
+ZA,ZAF,710,SF,South Africa
+GS,SGS,239,SX,South Georgia and the South Sandwich Islands
+KR,KOR,410,KS,South Korea
+SS,SSD,728,OD,South Sudan
+ES,ESP,724,SP,Spain
+LK,LKA,144,CE,Sri Lanka
+SD,SDN,729,SU,Sudan
+SR,SUR,740,NS,Suriname
+SJ,SJM,744,SV,Svalbard and Jan Mayen
+SE,SWE,752,SW,Sweden
+CH,CHE,756,SZ,Switzerland
+SY,SYR,760,SY,Syria
+TW,TWN,158,TW,Taiwan
+TJ,TJK,762,TI,Tajikistan
+TZ,TZA,834,TZ,Tanzania
+TH,THA,764,TH,Thailand
+TL,TLS,626,TT,Timor Leste
+TG,TGO,768,TO,Togo
+TK,TKL,772,TL,Tokelau
+TO,TON,776,TN,Tonga
+TT,TTO,780,TD,Trinidad and Tobago
+TN,TUN,788,TS,Tunisia
+TR,TUR,792,TU,Turkey
+TM,TKM,795,TX,Turkmenistan
+TC,TCA,796,TK,Turks and Caicos Islands
+TV,TUV,798,TV,Tuvalu
+VI,VIR,850,VQ,U.S. Virgin Islands
+UG,UGA,800,UG,Uganda
+UA,UKR,804,UP,Ukraine
+AE,ARE,784,AE,United Arab Emirates
+GB,GBR,826,UK,United Kingdom
+US,USA,840,US,United States
+UM,UMI,581,,United States Minor Outlying Islands
+UY,URY,858,UY,Uruguay
+UZ,UZB,860,UZ,Uzbekistan
+VU,VUT,548,NH,Vanuatu
+VA,VAT,336,VT,Vatican
+VE,VEN,862,VE,Venezuela
+VN,VNM,704,VM,Vietnam
+WF,WLF,876,WF,Wallis and Futuna
+EH,ESH,732,WI,Western Sahara
+YE,YEM,887,YM,Yemen
+ZM,ZMB,894,ZA,Zambia
+ZW,ZWE,716,ZI,Zimbabwe

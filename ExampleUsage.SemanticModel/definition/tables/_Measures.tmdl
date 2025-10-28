@@ -1,0 +1,19 @@
+table _Measures
+	lineageTag: 45ae8414-f73f-47a0-b6fe-982ba297dbb8
+
+	measure Flag = KlausFolz.CountryFlags.GetFlagWithISO3(SELECTEDVALUE(dCountries[ISO3]))
+		lineageTag: a2cdf2b7-120b-4c9a-a88e-a3d5656e0082
+		dataCategory: ImageUrl
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [a = _t]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"a", type text}}),
+				    #"Removed Columns" = Table.RemoveColumns(#"Changed Type",{"a"})
+				in
+				    #"Removed Columns"
+
+	annotation PBI_ResultType = Table
+
